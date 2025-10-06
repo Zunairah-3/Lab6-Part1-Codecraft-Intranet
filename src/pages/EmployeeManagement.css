@@ -1,0 +1,122 @@
+/* ===== PAGE LAYOUT ===== */
+.employee-management-container {
+  background-color: #1b1b1b; /* deep charcoal */
+  color: #ffffff;
+  padding: 2rem 4rem;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.employee-management-container h2 {
+  color: #ff6600; /* burnt orange */
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+/* ===== TABLE ===== */
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  margin-bottom: 2rem;
+}
+
+.employee-table thead {
+  background-color: #bf5700; /* UT Austin burnt orange */
+  color: #ffffff;
+}
+
+.employee-table th,
+.employee-table td {
+  padding: 12px 18px;
+  text-align: left;
+  border-bottom: 1px solid #3d3d3d;
+  color: #ffffff;
+}
+
+.employee-table tbody tr:hover {
+  background-color: #383838;
+  transition: background 0.3s;
+}
+
+/* Zebra stripe rows */
+.employee-table tbody tr:nth-child(even) {
+  background-color: #242424;
+}
+
+/* ===== FORM SECTION ===== */
+.employee-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.employee-form input {
+  background-color: #333;
+  border: 1px solid #555;
+  color: #fff;
+  padding: 0.6rem;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 130px;
+  transition: border 0.3s, background-color 0.3s;
+}
+
+.employee-form input:focus {
+  border: 1px solid #ff6600;
+  outline: none;
+  background-color: #3c3c3c;
+}
+
+/* ===== BUTTONS ===== */
+.employee-form button,
+.employee-table button {
+  background-color: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.employee-form button:hover,
+.employee-table button:hover {
+  background-color: #cc5200;
+  transform: scale(1.05);
+}
+
+/* ===== EDIT BUTTON ===== */
+.edit-btn {
+  background-color: #444;
+  color: #fff;
+  margin-right: 0.5rem;
+}
+
+.edit-btn:hover {
+  background-color: #666;
+}
+
+/* ===== DELETE BUTTON ===== */
+.delete-btn {
+  background-color: #d72638;
+}
+
+.delete-btn:hover {
+  background-color: #b01e2c;
+}
+
+/* ===== EMPTY TABLE STATE ===== */
+.no-data {
+  text-align: center;
+  color: #ff6600;
+  padding: 1rem;
+  font-weight: 500;
+}
